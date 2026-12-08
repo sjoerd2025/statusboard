@@ -31,7 +31,7 @@
     "size": 5221,
     "pkgUrl": "https://www.npmjs.com/package/abbrev",
     "deprecated": false,
-    "downloads": 412795565,
+    "downloads": 423224010,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/abbrev-js/discussions?discussions_q=",
@@ -8872,7 +8872,7 @@
     "size": 19985,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/agent",
     "deprecated": false,
-    "downloads": 105434512,
+    "downloads": 108317278,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/agent/discussions?discussions_q=",
@@ -17710,7 +17710,7 @@
     "size": 603639,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/arborist",
     "deprecated": false,
-    "downloads": 37788055,
+    "downloads": 38784603,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -17747,7 +17747,7 @@
     "size": 19893,
     "pkgUrl": "https://www.npmjs.com/package/bin-links",
     "deprecated": false,
-    "downloads": 44957760,
+    "downloads": 46096181,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/bin-links/discussions?discussions_q=",
@@ -26581,7 +26581,7 @@
     "size": 64916,
     "pkgUrl": "https://www.npmjs.com/package/cacache",
     "deprecated": false,
-    "downloads": 183393891,
+    "downloads": 188396372,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cacache/discussions?discussions_q=",
@@ -35422,7 +35422,7 @@
     "size": 13440,
     "pkgUrl": "https://www.npmjs.com/package/cmd-shim",
     "deprecated": false,
-    "downloads": 47690757,
+    "downloads": 48890186,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cmd-shim/discussions?discussions_q=",
@@ -44239,13 +44239,13 @@
     "defaultBranch": "latest",
     "url": "https://github.com/npm/cli/tree/latest/workspaces/config",
     "lastPush": {
-      "date": "2026-12-04T19:28:09Z",
-      "url": "https://github.com/npm/cli/commit/8322186965ad59ccc5758f6a6f8c8d284050aa61"
+      "date": "2026-12-08T18:38:51Z",
+      "url": "https://github.com/npm/cli/commit/6233734922ff4b9877212ced0b611edaf422efed"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/cli/actions/runs/47777014353/job/146486593137",
-      "conclusion": "failure"
+      "url": "https://github.com/npm/cli/actions",
+      "conclusion": "success"
     },
     "stars": null,
     "pkgPrivate": false,
@@ -44260,7 +44260,7 @@
     "size": 167235,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/config",
     "deprecated": false,
-    "downloads": 13776219,
+    "downloads": 14205766,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -44273,8 +44273,8 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/documentation",
     "lastPush": {
-      "date": "2026-12-07T17:35:32Z",
-      "url": "https://github.com/npm/documentation/commit/a0bbdfdce4e6f624181246b14ed855b0c8e4d1c7"
+      "date": "2026-12-08T02:22:58Z",
+      "url": "https://github.com/npm/documentation/commit/fab8ca7af8681c3789619dca4e4e8dd1d32c4dff"
     },
     "archived": false,
     "status": {
@@ -48071,10 +48071,10 @@
       ]
     },
     "issues": {
-      "count": 74,
+      "count": 75,
       "url": "https://github.com/npm/documentation/issues?q=is%3Aopen",
       "unlabeled": {
-        "count": 58,
+        "count": 59,
         "url": "https://github.com/npm/documentation/issues?q=is%3Aopen+no%3Alabel",
         "history": [
           9,
@@ -49327,7 +49327,7 @@
           52,
           52,
           52,
-          58
+          59
         ]
       },
       "priority": {
@@ -53095,7 +53095,7 @@
         68,
         68,
         68,
-        74
+        75
       ]
     }
   },
@@ -53131,7 +53131,7 @@
     "size": 11877,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/eslint-config",
     "deprecated": false,
-    "downloads": 41947,
+    "downloads": 43219,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/eslint-config/discussions?discussions_q=",
@@ -61958,7 +61958,7 @@
     "size": 26606,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/fs",
     "deprecated": false,
-    "downloads": 160928940,
+    "downloads": 165318845,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/fs/discussions?discussions_q=",
@@ -70792,7 +70792,7 @@
     "size": 22961,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/git",
     "deprecated": false,
-    "downloads": 79214159,
+    "downloads": 81493096,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/git/discussions?discussions_q=",
@@ -79633,7 +79633,7 @@
     "size": 28402,
     "pkgUrl": "https://www.npmjs.com/package/hosted-git-info",
     "deprecated": false,
-    "downloads": 579244253,
+    "downloads": 593578931,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/hosted-git-info/discussions?discussions_q=",
@@ -88477,7 +88477,7 @@
     "size": 13249,
     "pkgUrl": "https://www.npmjs.com/package/ignore-walk",
     "deprecated": false,
-    "downloads": 83358735,
+    "downloads": 85723960,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ignore-walk/discussions?discussions_q=",
@@ -97296,7 +97296,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 828,
+      "count": 827,
       "url": "https://github.com/npm/ini/stargazers"
     },
     "pkgPrivate": false,
@@ -97311,7 +97311,7 @@
     "size": 12140,
     "pkgUrl": "https://www.npmjs.com/package/ini",
     "deprecated": false,
-    "downloads": 928853535,
+    "downloads": 949411585,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ini/discussions?discussions_q=",
@@ -106137,7 +106137,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 350,
+      "count": 349,
       "url": "https://github.com/npm/init-package-json/stargazers"
     },
     "pkgPrivate": false,
@@ -106152,7 +106152,7 @@
     "size": 14431,
     "pkgUrl": "https://www.npmjs.com/package/init-package-json",
     "deprecated": false,
-    "downloads": 11468714,
+    "downloads": 11811593,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/init-package-json/discussions?discussions_q=",
@@ -114993,7 +114993,7 @@
     "size": 12361,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/installed-package-contents",
     "deprecated": false,
-    "downloads": 62457127,
+    "downloads": 64200384,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/installed-package-contents/discussions?discussions_q=",
@@ -123834,7 +123834,7 @@
     "size": 10230,
     "pkgUrl": "https://www.npmjs.com/package/json-parse-even-better-errors",
     "deprecated": false,
-    "downloads": 639527480,
+    "downloads": 656609270,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/json-parse-even-better-errors/discussions?discussions_q=",
@@ -132665,7 +132665,7 @@
     "size": 8616,
     "pkgUrl": "https://www.npmjs.com/package/libnpmaccess",
     "deprecated": false,
-    "downloads": 10796944,
+    "downloads": 11134257,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -132699,7 +132699,7 @@
     "size": 15175,
     "pkgUrl": "https://www.npmjs.com/package/libnpmdiff",
     "deprecated": false,
-    "downloads": 3265069,
+    "downloads": 3377126,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -132733,7 +132733,7 @@
     "size": 28820,
     "pkgUrl": "https://www.npmjs.com/package/libnpmexec",
     "deprecated": false,
-    "downloads": 3264684,
+    "downloads": 3376244,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -132767,7 +132767,7 @@
     "size": 11134,
     "pkgUrl": "https://www.npmjs.com/package/libnpmfund",
     "deprecated": false,
-    "downloads": 3264362,
+    "downloads": 3376217,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -132804,7 +132804,7 @@
     "size": 11169,
     "pkgUrl": "https://www.npmjs.com/package/libnpmhook",
     "deprecated": false,
-    "downloads": 1853282,
+    "downloads": 1912651,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/libnpmhook/discussions?discussions_q=",
@@ -137428,7 +137428,7 @@
     "size": 8122,
     "pkgUrl": "https://www.npmjs.com/package/libnpmorg",
     "deprecated": false,
-    "downloads": 3536246,
+    "downloads": 3652597,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137462,7 +137462,7 @@
     "size": 8192,
     "pkgUrl": "https://www.npmjs.com/package/libnpmpack",
     "deprecated": false,
-    "downloads": 3299020,
+    "downloads": 3410996,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137496,7 +137496,7 @@
     "size": 29156,
     "pkgUrl": "https://www.npmjs.com/package/libnpmpublish",
     "deprecated": false,
-    "downloads": 11324234,
+    "downloads": 11660116,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137530,7 +137530,7 @@
     "size": 8937,
     "pkgUrl": "https://www.npmjs.com/package/libnpmsearch",
     "deprecated": false,
-    "downloads": 3589934,
+    "downloads": 3706855,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137564,7 +137564,7 @@
     "size": 8756,
     "pkgUrl": "https://www.npmjs.com/package/libnpmteam",
     "deprecated": false,
-    "downloads": 3535499,
+    "downloads": 3651808,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137598,7 +137598,7 @@
     "size": 15211,
     "pkgUrl": "https://www.npmjs.com/package/libnpmversion",
     "deprecated": false,
-    "downloads": 3225924,
+    "downloads": 3335841,
     "discussions": null,
     "prs": null,
     "issues": null
@@ -137635,7 +137635,7 @@
     "size": 53177,
     "pkgUrl": "https://www.npmjs.com/package/make-fetch-happen",
     "deprecated": false,
-    "downloads": 153759085,
+    "downloads": 157952820,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/make-fetch-happen/discussions?discussions_q=",
@@ -146476,7 +146476,7 @@
     "size": 10977,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/map-workspaces",
     "deprecated": false,
-    "downloads": 44558113,
+    "downloads": 45810593,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/map-workspaces/discussions?discussions_q=",
@@ -155310,7 +155310,7 @@
     "size": 30321,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/metavuln-calculator",
     "deprecated": false,
-    "downloads": 35993344,
+    "downloads": 36951758,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/metavuln-calculator/discussions?discussions_q=",
@@ -164144,7 +164144,7 @@
     "size": 4961,
     "pkgUrl": "https://www.npmjs.com/package/minify-registry-metadata",
     "deprecated": false,
-    "downloads": 6568,
+    "downloads": 6758,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/minify-registry-metadata/discussions?discussions_q=",
@@ -172947,13 +172947,13 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/minipass-fetch",
     "lastPush": {
-      "date": "2026-12-08T00:56:22Z",
-      "url": "https://github.com/npm/minipass-fetch/commit/8177283ac24c370863231f1c58bfb7e91d0667df"
+      "date": "2026-12-08T22:52:13Z",
+      "url": "https://github.com/npm/minipass-fetch/commit/2604697d5786ff8720954e519dc6d3ce0abffb6f"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/minipass-fetch/actions/runs/47958242203/job/147113599758",
-      "conclusion": "failure"
+      "url": "https://github.com/npm/minipass-fetch/actions",
+      "conclusion": "success"
     },
     "stars": {
       "count": 60,
@@ -172962,7 +172962,7 @@
     "pkgPrivate": false,
     "pkgName": "minipass-fetch",
     "coverage": 100,
-    "templateVersion": "5.1.1",
+    "templateVersion": "5.2.1",
     "license": "MIT",
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0",
     "version": "6.0.1",
@@ -172971,7 +172971,7 @@
     "size": 47868,
     "pkgUrl": "https://www.npmjs.com/package/minipass-fetch",
     "deprecated": false,
-    "downloads": 148917162,
+    "downloads": 152967912,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/minipass-fetch/discussions?discussions_q=",
@@ -175489,7 +175489,7 @@
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 3,
       "url": "https://github.com/npm/minipass-fetch/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -176744,7 +176744,7 @@
         3,
         3,
         3,
-        4
+        3
       ]
     },
     "issues": {
@@ -181812,7 +181812,7 @@
     "size": 6678,
     "pkgUrl": "https://www.npmjs.com/package/mute-stream",
     "deprecated": false,
-    "downloads": 571519879,
+    "downloads": 587919044,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/mute-stream/discussions?discussions_q=",
@@ -190646,7 +190646,7 @@
     "size": 2711,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/name-from-folder",
     "deprecated": false,
-    "downloads": 46235365,
+    "downloads": 47533443,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/name-from-folder/discussions?discussions_q=",
@@ -199487,7 +199487,7 @@
     "size": 2692,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/node-gyp",
     "deprecated": false,
-    "downloads": 63977438,
+    "downloads": 65779493,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-gyp/discussions?discussions_q=",
@@ -208328,7 +208328,7 @@
     "size": 26511,
     "pkgUrl": "https://www.npmjs.com/package/nopt",
     "deprecated": false,
-    "downloads": 439763184,
+    "downloads": 450945561,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/nopt/discussions?discussions_q=",
@@ -217169,7 +217169,7 @@
     "size": 28469,
     "pkgUrl": "https://www.npmjs.com/package/normalize-package-data",
     "deprecated": false,
-    "downloads": 327811416,
+    "downloads": 336858901,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/normalize-package-data/discussions?discussions_q=",
@@ -225986,8 +225986,8 @@
     "defaultBranch": "latest",
     "url": "https://github.com/npm/cli",
     "lastPush": {
-      "date": "2026-12-07T19:17:04Z",
-      "url": "https://github.com/npm/cli/commit/3146deba7bed5899b5d1a373d50a7bccbec3e4b9"
+      "date": "2026-12-08T18:38:51Z",
+      "url": "https://github.com/npm/cli/commit/6233734922ff4b9877212ced0b611edaf422efed"
     },
     "archived": false,
     "status": {
@@ -225995,7 +225995,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 10302,
+      "count": 10303,
       "url": "https://github.com/npm/cli/stargazers"
     },
     "pkgPrivate": false,
@@ -226010,7 +226010,7 @@
     "size": 12467986,
     "pkgUrl": "https://www.npmjs.com/package/npm",
     "deprecated": false,
-    "downloads": 100409535,
+    "downloads": 102638723,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cli/discussions?discussions_q=",
@@ -228528,7 +228528,7 @@
       ]
     },
     "prs": {
-      "count": 289,
+      "count": 294,
       "url": "https://github.com/npm/cli/pulls?q=is%3Aopen",
       "release": {
         "url": "https://github.com/npm/cli/pull/10422",
@@ -229786,11 +229786,11 @@
         177,
         174,
         179,
-        289
+        294
       ]
     },
     "issues": {
-      "count": 606,
+      "count": 604,
       "url": "https://github.com/npm/cli/issues?q=is%3Aopen",
       "unlabeled": {
         "count": 38,
@@ -232309,7 +232309,7 @@
         ]
       },
       "triage": {
-        "count": 159,
+        "count": 154,
         "url": "https://github.com/npm/cli/issues?q=is%3Aopen+label%3A%22Needs+Triage%22",
         "history": [
           124,
@@ -233563,7 +233563,7 @@
           257,
           254,
           251,
-          159
+          154
         ]
       },
       "history": [
@@ -234818,7 +234818,7 @@
         635,
         634,
         637,
-        606
+        604
       ]
     }
   },
@@ -234854,7 +234854,7 @@
     "size": 11917,
     "pkgUrl": "https://www.npmjs.com/package/npm-audit-report",
     "deprecated": false,
-    "downloads": 3502675,
+    "downloads": 3617764,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-audit-report/discussions?discussions_q=",
@@ -243695,7 +243695,7 @@
     "size": 10264,
     "pkgUrl": "https://www.npmjs.com/package/npm-bundled",
     "deprecated": false,
-    "downloads": 80244713,
+    "downloads": 82473366,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-bundled/discussions?discussions_q=",
@@ -252536,7 +252536,7 @@
     "size": 12123,
     "pkgUrl": "https://www.npmjs.com/package/npm-install-checks",
     "deprecated": false,
-    "downloads": 81582073,
+    "downloads": 83913384,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-install-checks/discussions?discussions_q=",
@@ -270225,7 +270225,7 @@
     "size": 3886,
     "pkgUrl": "https://www.npmjs.com/package/npm-normalize-package-bin",
     "deprecated": false,
-    "downloads": 137196852,
+    "downloads": 141130872,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-normalize-package-bin/discussions?discussions_q=",
@@ -279066,7 +279066,7 @@
     "size": 21753,
     "pkgUrl": "https://www.npmjs.com/package/npm-package-arg",
     "deprecated": false,
-    "downloads": 199144436,
+    "downloads": 204177506,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-package-arg/discussions?discussions_q=",
@@ -287910,7 +287910,7 @@
     "size": 27137,
     "pkgUrl": "https://www.npmjs.com/package/npm-packlist",
     "deprecated": false,
-    "downloads": 79555927,
+    "downloads": 81765320,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-packlist/discussions?discussions_q=",
@@ -296751,7 +296751,7 @@
     "size": 16714,
     "pkgUrl": "https://www.npmjs.com/package/npm-pick-manifest",
     "deprecated": false,
-    "downloads": 83868253,
+    "downloads": 86242382,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-pick-manifest/discussions?discussions_q=",
@@ -305585,7 +305585,7 @@
     "size": 24021,
     "pkgUrl": "https://www.npmjs.com/package/npm-profile",
     "deprecated": false,
-    "downloads": 3601526,
+    "downloads": 3718908,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-profile/discussions?discussions_q=",
@@ -314404,7 +314404,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 163,
+      "count": 164,
       "url": "https://github.com/npm/npm-registry-fetch/stargazers"
     },
     "pkgPrivate": false,
@@ -314419,7 +314419,7 @@
     "size": 44541,
     "pkgUrl": "https://www.npmjs.com/package/npm-registry-fetch",
     "deprecated": false,
-    "downloads": 67862492,
+    "downloads": 69741470,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-registry-fetch/discussions?discussions_q=",
@@ -323260,7 +323260,7 @@
     "size": 4497,
     "pkgUrl": "https://www.npmjs.com/package/npm-user-validate",
     "deprecated": false,
-    "downloads": 3739060,
+    "downloads": 3859420,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-user-validate/discussions?discussions_q=",
@@ -332101,7 +332101,7 @@
     "size": 54020,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/package-json",
     "deprecated": false,
-    "downloads": 73684078,
+    "downloads": 75826378,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/package-json/discussions?discussions_q=",
@@ -334619,7 +334619,7 @@
       ]
     },
     "prs": {
-      "count": 5,
+      "count": 6,
       "url": "https://github.com/npm/package-json/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -335874,7 +335874,7 @@
         3,
         3,
         3,
-        5
+        6
       ]
     },
     "issues": {
@@ -340927,7 +340927,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 409,
+      "count": 410,
       "url": "https://github.com/npm/pacote/stargazers"
     },
     "pkgPrivate": false,
@@ -340942,7 +340942,7 @@
     "size": 82685,
     "pkgUrl": "https://www.npmjs.com/package/pacote",
     "deprecated": false,
-    "downloads": 65682919,
+    "downloads": 67523790,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/pacote/discussions?discussions_q=",
@@ -349786,7 +349786,7 @@
     "size": 6408,
     "pkgUrl": "https://www.npmjs.com/package/parse-conflict-json",
     "deprecated": false,
-    "downloads": 37795365,
+    "downloads": 38808463,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/parse-conflict-json/discussions?discussions_q=",
@@ -358627,7 +358627,7 @@
     "size": 12583,
     "pkgUrl": "https://www.npmjs.com/package/proc-log",
     "deprecated": false,
-    "downloads": 361550141,
+    "downloads": 370574857,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/proc-log/discussions?discussions_q=",
@@ -367461,7 +367461,7 @@
     "size": 13057,
     "pkgUrl": "https://www.npmjs.com/package/proggy",
     "deprecated": false,
-    "downloads": 31900312,
+    "downloads": 32736490,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/proggy/discussions?discussions_q=",
@@ -376302,7 +376302,7 @@
     "size": 17692,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/promise-spawn",
     "deprecated": false,
-    "downloads": 83492623,
+    "downloads": 85869508,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/promise-spawn/discussions?discussions_q=",
@@ -385143,7 +385143,7 @@
     "size": 10970,
     "pkgUrl": "https://www.npmjs.com/package/promzard",
     "deprecated": false,
-    "downloads": 11318785,
+    "downloads": 11659989,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/promzard/discussions?discussions_q=",
@@ -387659,7 +387659,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 3,
       "url": "https://github.com/npm/promzard/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -388913,7 +388913,7 @@
         1,
         1,
         1,
-        2
+        3
       ]
     },
     "issues": {
@@ -393977,7 +393977,7 @@
     "size": 11035,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/query",
     "deprecated": false,
-    "downloads": 33352730,
+    "downloads": 34229176,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/query/discussions?discussions_q=",
@@ -402755,7 +402755,7 @@
     "size": 25768,
     "pkgUrl": "https://www.npmjs.com/package/read",
     "deprecated": false,
-    "downloads": 31398253,
+    "downloads": 32179735,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read/discussions?discussions_q=",
@@ -411596,7 +411596,7 @@
     "size": 5450,
     "pkgUrl": "https://www.npmjs.com/package/read-cmd-shim",
     "deprecated": false,
-    "downloads": 48123462,
+    "downloads": 49322626,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read-cmd-shim/discussions?discussions_q=",
@@ -420437,7 +420437,7 @@
     "size": 8695,
     "pkgUrl": "https://www.npmjs.com/package/read-package-json-fast",
     "deprecated": false,
-    "downloads": 40288196,
+    "downloads": 41531499,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read-package-json-fast/discussions?discussions_q=",
@@ -429278,7 +429278,7 @@
     "size": 16860,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/redact",
     "deprecated": false,
-    "downloads": 66226275,
+    "downloads": 68093310,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/redact/discussions?discussions_q=",
@@ -435003,7 +435003,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 781,
+      "count": 782,
       "url": "https://github.com/npm/rfcs/stargazers"
     },
     "pkgPrivate": true,
@@ -443859,7 +443859,7 @@
     "size": 18343,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/run-script",
     "deprecated": false,
-    "downloads": 65021880,
+    "downloads": 66868668,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/run-script/discussions?discussions_q=",
@@ -452685,7 +452685,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 5486,
+      "count": 5487,
       "url": "https://github.com/npm/node-semver/stargazers"
     },
     "pkgPrivate": false,
@@ -452700,7 +452700,7 @@
     "size": 118657,
     "pkgUrl": "https://www.npmjs.com/package/semver",
     "deprecated": false,
-    "downloads": 5007740893,
+    "downloads": 5121287324,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-semver/discussions?discussions_q=",
@@ -456477,10 +456477,10 @@
       ]
     },
     "issues": {
-      "count": 47,
+      "count": 51,
       "url": "https://github.com/npm/node-semver/issues?q=is%3Aopen",
       "unlabeled": {
-        "count": 13,
+        "count": 17,
         "url": "https://github.com/npm/node-semver/issues?q=is%3Aopen+no%3Alabel",
         "history": [
           19,
@@ -457734,7 +457734,7 @@
           10,
           10,
           10,
-          13
+          17
         ]
       },
       "priority": {
@@ -461505,7 +461505,7 @@
         43,
         43,
         43,
-        47
+        51
       ]
     }
   },
@@ -461541,7 +461541,7 @@
     "size": 38519,
     "pkgUrl": "https://www.npmjs.com/package/ssri",
     "deprecated": false,
-    "downloads": 197887969,
+    "downloads": 203359233,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ssri/discussions?discussions_q=",
@@ -470358,12 +470358,12 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/stafftools",
     "lastPush": {
-      "date": "2026-04-23T17:48:38Z",
-      "url": "https://github.com/npm/stafftools/commit/6683e539d0e2e23d0bc4df993e199844b1ff62b3"
+      "date": "2026-12-08T18:30:05Z",
+      "url": "https://github.com/npm/stafftools/commit/b30c8e144a74c16834b0535ce4b9424244ebf7a8"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/stafftools/actions/runs/24850161139/job/72748420595",
+      "url": "https://github.com/npm/stafftools/actions/runs/48130943808/job/147706642434",
       "conclusion": "failure"
     },
     "stars": {
@@ -470373,16 +470373,16 @@
     "pkgPrivate": false,
     "pkgName": "@npmcli/stafftools",
     "coverage": 0,
-    "templateVersion": "4.30.0",
+    "templateVersion": "5.0.0",
     "license": "ISC",
     "node": ">=24.11.0",
-    "version": "3.2.0",
-    "repoVersion": "3.2.0",
-    "lastPublished": "2026-01-21T17:27:24.078Z",
-    "size": 95732,
+    "version": "3.2.1",
+    "repoVersion": "3.2.1",
+    "lastPublished": "2026-12-08T18:20:08.052Z",
+    "size": 96534,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/stafftools",
     "deprecated": false,
-    "downloads": 165,
+    "downloads": 164,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/stafftools/discussions?discussions_q=",
@@ -472900,10 +472900,7 @@
     "prs": {
       "count": 8,
       "url": "https://github.com/npm/stafftools/pulls?q=is%3Aopen",
-      "release": {
-        "url": "https://github.com/npm/stafftools/pull/178",
-        "version": "3.2.1"
-      },
+      "release": null,
       "history": [
         0,
         0,
@@ -479195,8 +479192,8 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/statusboard",
     "lastPush": {
-      "date": "2026-12-07T12:36:07Z",
-      "url": "https://github.com/npm/statusboard/commit/2d0990d742f78120d69b8b186cb360b524f5d4f7"
+      "date": "2026-12-08T12:37:31Z",
+      "url": "https://github.com/npm/statusboard/commit/4478da346b3c21102ba6764b23c7f8ad63f8369e"
     },
     "archived": false,
     "status": {
@@ -479204,7 +479201,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 213,
+      "count": 214,
       "url": "https://github.com/npm/statusboard/stargazers"
     },
     "pkgPrivate": true,
@@ -488060,7 +488057,7 @@
     "size": 167789,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/template-oss",
     "deprecated": false,
-    "downloads": 55274,
+    "downloads": 56520,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/template-oss/discussions?discussions_q=",
@@ -496894,7 +496891,7 @@
     "size": 9675,
     "pkgUrl": "https://www.npmjs.com/package/@npm/types",
     "deprecated": false,
-    "downloads": 2174542,
+    "downloads": 2199876,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/types/discussions?discussions_q=",
@@ -503628,7 +503625,7 @@
     "size": 3744,
     "pkgUrl": "https://www.npmjs.com/package/unique-filename",
     "deprecated": false,
-    "downloads": 117390660,
+    "downloads": 120533352,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/unique-filename/discussions?discussions_q=",
@@ -512469,7 +512466,7 @@
     "size": 2909,
     "pkgUrl": "https://www.npmjs.com/package/unique-slug",
     "deprecated": false,
-    "downloads": 117487527,
+    "downloads": 120642647,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/unique-slug/discussions?discussions_q=",
@@ -521310,7 +521307,7 @@
     "size": 9256,
     "pkgUrl": "https://www.npmjs.com/package/validate-npm-package-name",
     "deprecated": false,
-    "downloads": 309294049,
+    "downloads": 316568368,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/validate-npm-package-name/discussions?discussions_q=",
@@ -530151,7 +530148,7 @@
     "size": 7487,
     "pkgUrl": "https://www.npmjs.com/package/which",
     "deprecated": false,
-    "downloads": 2052688975,
+    "downloads": 2097480025,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-which/discussions?discussions_q=",
@@ -538992,7 +538989,7 @@
     "size": 12235,
     "pkgUrl": "https://www.npmjs.com/package/write-file-atomic",
     "deprecated": false,
-    "downloads": 579139155,
+    "downloads": 595488058,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/write-file-atomic/discussions?discussions_q=",
